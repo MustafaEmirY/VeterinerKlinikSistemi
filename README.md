@@ -290,7 +290,7 @@ Uygulama, resmi **`ModelContextProtocol.AspNetCore` (`2.4.0`)** paketi ile **Str
 #### 1. `asi_takvimi` Aracı Çağrısı (`Pamuk`)
 4 MCP aracının listelendiği, `asi_takvimi` aracının `hayvanAdi: "Pamuk"` parametresiyle çağrıldığı ve `POST http://localhost:5117/mcp` isteğinin `200 OK` ile pamuk'un geçmiş/yaklaşan aşılarını döndürdüğü MCP Inspector çıktısı:
 
-![MCP Inspector - asi_takvimi Aracı](docs/screenshots/mcp-asi-takvimi.jpg)
+![MCP Inspector - asi_takvimi Aracı](docs/screenshots/mcp-asi-takvimi.png)
 
 #### 2. `randevu_olustur` Yazma Aracı Çağrısı (`Pamuk`)
 Yazma aracı olan `randevu_olustur` ile `2026-12-01 10:30` için `Bekliyor` durumunda yeni randevu oluşturulmasının MCP Inspector çıktısı:
@@ -302,7 +302,7 @@ Yazma aracı olan `randevu_olustur` ile `2026-12-01 10:30` için `Bekliyor` duru
 ## 6. Uygulama Ekran Görüntüleri
 
 ### Ana Sayfa ve Klinik Hizmetleri
-![Ana Sayfa](docs/screenshots/ana-sayfa.jpg)
+![Ana Sayfa](docs/screenshots/ana-sayfa.png)
 
 ### Yeni Randevu Oluşturma ve REST API Destekli Canlı Saat Seçimi
 ![Yeni Randevu Oluşturma](docs/screenshots/randevu-olustur.png)
@@ -311,7 +311,7 @@ Yazma aracı olan `randevu_olustur` ile `2026-12-01 10:30` için `Bekliyor` duru
 ![Evcil Hayvanlarım](docs/screenshots/evcil-hayvanlar.png)
 
 ### Admin Paneli
-![Admin Paneli](docs/screenshots/admin-paneli.jpg)
+![Admin Paneli](docs/screenshots/admin-paneli.png)
 
 ### Hizmet Bazlı Randevu ve Ciro Raporu (REST API + LINQ)
 ![Hizmet Bazlı Randevu ve Ciro Raporu](docs/screenshots/ciro-raporu.png)
